@@ -18,7 +18,6 @@ minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - "expo-asset@58.0.21"
   - "expo-linking@58.0.17"
-  - "expo-notifications@58.1.9"
 
 allowBuilds:
   '@parcel/watcher': true
